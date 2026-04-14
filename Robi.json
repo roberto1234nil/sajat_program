@@ -1,0 +1,16 @@
+{
+    "nev": "Robi",
+    "kaszt": "Harcos",
+    "hp": 196,
+    "max_hp": 210,
+    "tamadas": 35,
+    "mana": 10,
+    "inventory": [
+        "Gyógyital",
+        "Gyógyital",
+        "Gyógyital",
+        "Gyógyital"
+    ],
+    "szint": 4,
+    "xp": 360
+}
